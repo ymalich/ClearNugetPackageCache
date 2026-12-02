@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <LangVersion>latest</LangVersion>
+    <TargetFramework>net472</TargetFramework>
+    <Nullable>enable</Nullable>
+
+    <VersionPrefix>1.0.1</VersionPrefix>
+    <InformationalVersion>1.0.1 2026-12-02</InformationalVersion>
+    <Company>Yury Malich</Company>
+    <Copyright>Yury Malich</Copyright>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>ClearNugetPackageCache.Tests</_Parameter1>
+    </AssemblyAttribute>
+  </ItemGroup>
+
+</Project>
